@@ -1,5 +1,7 @@
 <h1 align="center">Hi, I'm Philip 👋</h1>
-<p align="center">Full-stack developer in Accra · TypeScript, Go & observability</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=2F81F7&center=true&vCenter=true&width=520&lines=Full-stack+developer+in+Accra;TypeScript%2C+Go+%26+observability;Building+wasitus;Making+alerts+actually+fire" alt="Full-stack developer in Accra · TypeScript, Go & observability" />
+</p>
 
 <p align="center">
   <a href="https://philipallotey.vercel.app/">Portfolio</a> ·
@@ -43,3 +45,9 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=alloteyphil&layout=compact&hide_border=true&theme=transparent" alt="Top languages" height="165" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=alloteyphil&hide_border=true&theme=transparent" alt="GitHub streak" height="165" />
 </p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alloteyphil/alloteyphil/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/alloteyphil/alloteyphil/output/github-snake.svg" />
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/alloteyphil/alloteyphil/output/github-snake.svg" />
+</picture>
