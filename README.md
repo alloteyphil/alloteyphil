@@ -1,7 +1,5 @@
 <h1 align="center">Hi, I'm Philip 👋</h1>
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=2F81F7&center=true&vCenter=true&width=520&lines=Full-stack+developer+in+Accra;TypeScript%2C+Go+%26+observability;Building+wasitus;Making+alerts+actually+fire" alt="Full-stack developer in Accra · TypeScript, Go & observability" />
-</p>
+<p align="center">Full-stack developer in Accra · TypeScript, Go & observability</p>
 
 <p align="center">
   <a href="https://philipallotey.vercel.app/">Portfolio</a> ·
