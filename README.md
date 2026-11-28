@@ -1,25 +1,45 @@
-### Hi, I'm Philip 👋
+<h1 align="center">Hi, I'm Philip 👋</h1>
+<p align="center">Full-stack developer in Accra · TypeScript, Go & observability</p>
 
-Full-stack developer in Accra. I build web apps in TypeScript, mostly the kind where lots of people use the same thing at once, and lately I spend a lot of time on observability: traces, alerts and working out what actually broke.
+<p align="center">
+  <a href="https://philipallotey.vercel.app/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/alloteyphilip/">LinkedIn</a>
+</p>
 
-**Right now:** building [`wasitus`](https://github.com/alloteyphil/wasitus), a CLI that tells you whether an incident was caused by your own deploy or by something outside your control.
+```json
+{
+  "name": "Philip Allotey",
+  "role": "Full-stack developer",
+  "location": "Accra, Ghana",
+  "building": "wasitus: tells you whether an incident was your deploy or something outside your control",
+  "likes": ["apps lots of people use at once", "traces that explain what broke", "clean UIs"],
+  "askMeAbout": ["Next.js", "OpenTelemetry", "SigNoz", "alerting that actually fires"],
+  "openTo": "collaborating on interesting projects",
+  "portfolio": "https://philipallotey.vercel.app"
+}
+```
 
-#### Things I've built
+### 🛠 Stack
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [wasitus](https://github.com/alloteyphil/wasitus) | Incident timeline and "was it us?" verdict from OpenTelemetry/SigNoz and GitHub data. `brew install alloteyphil/wasitus/wasitus` | Go |
-| [FleetPulse](https://fleetpulse-alpha.vercel.app) | Real-time telemetry console for a 1,200-vehicle logistics fleet | TypeScript, Next.js |
-| [Pulse Notes](https://pulse-notes.vercel.app/) | Collaborative notes with live presence and auto-save | TypeScript, Next.js |
-| [Trackr](https://trackrfinance.vercel.app/) | Income and expense tracking with spending insights | TypeScript, Next.js |
-| [Natours](https://natours-hazel-one.vercel.app/) | Tour booking with auth and payments | TypeScript |
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,go,python,postgres,aws,vercel,docker,githubactions,figma&perline=14" alt="TypeScript, JavaScript, React, Next.js, Tailwind, Node.js, Go, Python, PostgreSQL, AWS, Vercel, Docker, GitHub Actions, Figma" />
+</p>
 
-More on my portfolio: **[philipallotey.vercel.app](https://philipallotey.vercel.app/)**
+### 🚀 Things I've built
 
-#### Tools I use
+```json
+[
+  { "name": "wasitus",     "what": "Incident timeline + 'was it us?' verdict from OpenTelemetry and GitHub", "stack": ["Go"],                  "install": "brew install alloteyphil/wasitus/wasitus" },
+  { "name": "FleetPulse",  "what": "Real-time telemetry console for a 1,200-vehicle logistics fleet",       "stack": ["TypeScript", "Next.js"], "live": "https://fleetpulse-alpha.vercel.app" },
+  { "name": "Pulse Notes", "what": "Collaborative notes with live presence and auto-save",                  "stack": ["TypeScript", "Next.js"], "live": "https://pulse-notes.vercel.app" },
+  { "name": "Trackr",      "what": "Income and expense tracking with spending insights",                    "stack": ["TypeScript", "Next.js"], "live": "https://trackrfinance.vercel.app" },
+  { "name": "Natours",     "what": "Tour booking with auth and payments",                                   "stack": ["TypeScript"],            "live": "https://natours-hazel-one.vercel.app" }
+]
+```
 
-TypeScript · React · Next.js · Tailwind · Node.js · Go · Python · PostgreSQL · OpenTelemetry · SigNoz · AWS · Vercel · GitHub Actions
+### 📊 Activity
 
-#### Find me
-
-[Portfolio](https://philipallotey.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/alloteyphilip/)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=alloteyphil&layout=compact&hide_border=true&theme=transparent" alt="Top languages" height="165" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=alloteyphil&hide_border=true&theme=transparent" alt="GitHub streak" height="165" />
+</p>
